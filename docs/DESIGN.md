@@ -1,0 +1,4 @@
+# Design system
+Slate violet, parchment and clay orange compose a restrained original geometric print identity. The asymmetrical hero and archive alternate calculated polygon plates and short editorial explanation. All plates are generated from independently authored site sets, with explicit polygon boundaries and clean point marks. The cover and four archive plates plus the mark are separate original SVGs.
+The workbench separates native draft controls, a compact receipt, then actual SVG cells and a text table of applied site coordinates and areas. The selected cell is highlighted independently of its numerical receipt. At narrow widths comparative content stacks without hidden document overflow.
+The Framer Section01 public listing informed only broad editorial hierarchy. No source, exact layout, third-party images or fonts are copied; the project is not architecture or planning.
