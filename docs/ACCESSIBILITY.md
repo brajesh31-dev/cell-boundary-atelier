@@ -1,0 +1,3 @@
+# Accessibility design
+Pages have semantic header, nav, main, footer, one H1 and a keyboard-visible skip link. Native controls preserve platform semantics. Draft status uses a status region. Applied selected area, count, total area, site coordinates and per-cell areas are independently readable in text; SVG colors are not the only signal. The table has a descriptive caption and explicit column headers. The SVG has an accessible name.
+Comparative content stacks on narrow widths and the range controls support native keyboard semantics. Reduced motion disables smooth scrolling. Hosted tests exercise keyboard, touch-capable contexts and document width at four viewport widths and both motion preferences. This is not comprehensive accessibility certification.
