@@ -1,0 +1,2 @@
+# Support
+For a geometry issue include the synthetic arrangement, selected site, offset pair and expected versus observed vertices or areas. For layout issues include browser, viewport and motion preference. Search issues and use Discussions if enabled for conceptual questions. Do not supply real geographic coordinates or private records. No real allocation, navigation, engineering or planning service is represented.
