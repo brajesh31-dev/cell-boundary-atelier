@@ -1,0 +1,2 @@
+# Original work and scope
+Cell Boundary Atelier is fictional. Independent source, vector plates and editorial text were authored for this project. The official Framer Section01 listing informed broad portfolio hierarchy only. No proprietary source, images, text, fonts or exact composition was copied. No actual clients, geographic datasets, planning or construction advice, transactions, audio, license grant, release or package publication.
