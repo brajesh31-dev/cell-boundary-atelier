@@ -1,0 +1,4 @@
+# Verification
+Model tests cover 18 selected sites across four sets ×9 offset pairs =162 settings. Independent line-pair oracle checks actual polygons' feasible vertices, individual areas using site-centered triangles, closest-site inequality and fixed total100. A separate fixture checks bounded normalization and history.
+Actual browser assertions read SVG polygon vertex arrays, independently sum their shoelace geometry in abstract units and compare default Quartet, +1 offset, archive Stagger and source site positions. They exercise native draft/apply, Home/End, touch, Undo/Reset, selected site changes, exact receipt values, canonical page loads, original illustrations, 404, browser errors and document overflow at 320/390/768/1440 across both motion preferences.
+Pinned Pages workflow requires Node and real Chromium before deployment. CodeQL scans readable JavaScript and Actions, with explicit extractor opt-in. Source preparation alone is no hosted deployment claim.
