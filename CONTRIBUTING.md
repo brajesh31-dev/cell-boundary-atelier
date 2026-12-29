@@ -1,0 +1,2 @@
+# Contributing
+Keep geometric experiments confined to fabricated coordinate sets. Do not import real geographic, population, planning or route records, copied templates or client material. Any model change must update the independent line-intersection oracle and actual browser polygon assertions. Preserve native controls, textual geometry receipts, explicit bounds and transparent limitations. Run model and browser tests before proposing changes. No package, release or license authority is implied.
