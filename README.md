@@ -43,7 +43,17 @@ npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund pl
 CHROMIUM_PATH=/path/to/chrome npm run test:browser
 ```
 
-The actual hosted fixture checks SVG polygon vertices and areas, source site positions, draft/apply/undo/reset, touch and keyboard, canonical routes, original art, 404, overflow and errors across four widths and both motion preferences. Pages and CodeQL outcomes must be observed at the final commit.
+The actual hosted fixture checks SVG polygon vertices and areas, source site positions, draft/apply/undo/reset, touch and keyboard, canonical routes, original art, 404, overflow and errors across four widths and both motion preferences. The observed hosted and independent replay evidence is recorded below.
+
+## Verified deployment (2026-12-29)
+
+Original exact 36-file source commit [3880dd0](https://github.com/brajesh31-dev/cell-boundary-atelier/commit/3880dd0c2da24758743c2cb684f4e56707833764) passed [Pages run 52522073005](https://github.com/brajesh31-dev/cell-boundary-atelier/actions/runs/52522073005): both Node suites, actual Chromium at eight viewport/motion combinations, artifact and deployment. [CodeQL run 52522073059](https://github.com/brajesh31-dev/cell-boundary-atelier/actions/runs/52522073059) passed both analyses; actual logs confirm 4/4 JavaScript and 2/2 Actions files extracted, with results uploaded. The six-route sitemap was validated against the six original canonical pages.
+
+A separate nearest-site membership and polygon-area oracle checked all 162 settings, 3,379 polygon vertices and 71,442 sample points, producing 222,956 assertions. All covered points belonged exactly to their nearest-site cell or cells when tied; the maximum total-area deviation from 100 was about 2.84×10⁻¹⁴.
+
+Independent live replay confirmed default Quartet four cells of area 25, total 100 and first SVG polygon (30,30),(200,30),(200,200),(30,200), site (98,98). Native horizontal End changed only the draft; Apply +1 moved the site to (132,98) and first area to 27.6042, with individual areas 27.6041667, 22.5, 25, 24.8958333 and total 100. Applying vertical −1 moved the site to (132,64), area 24.0286. Undo restored the +1 horizontal state; Reset restored neutral and disabled Undo. All four archive illustrations loaded, and Stagger opened six polygons of areas 17.5, 15, 17.5, 17.5, 15, 17.5, again total 100. No desktop overflow or app-origin errors were observed in the separate replay.
+
+At that checkpoint GitHub listed zero open code scanning, dependency vulnerability, malware and secret scanning alerts, only main, and no open pull requests or issues. These results cover the bounded fabricated geometry and tested controls, not real geography, construction, planning, navigation or blanket security/accessibility guarantees.
 
 ## Original work
 Official Framer marketplace [Section01](https://www.framer.com/marketplace/templates/section01/) informed only broad asymmetric editorial portfolio hierarchy. Every graphic, source file, fictional narrative and layout is independent. No Framer files, proprietary design, image, text or font is copied. No actual planning, commercial claim, transactions, audio, license grant, release or package distribution.
