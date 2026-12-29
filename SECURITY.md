@@ -1,0 +1,3 @@
+# Security
+Only allowlisted study keys and bounded numeric controls enter the synthetic model. SVG elements are created with the namespaced DOM API, attributes derive from numeric coordinates, and text uses textContent. No persistent storage, forms, uploaded data, secrets, credentials, external runtime calls or accounts exist.
+Report reproducible concerns through the repository security option if available or a minimal issue without secrets; include commit, browser and synthetic settings. Pinned test tooling and scoped Pages workflow permissions are used. CodeQL scan results are not exhaustive security guarantees.
